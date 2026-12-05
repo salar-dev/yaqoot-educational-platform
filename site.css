@@ -1,0 +1,30 @@
+@font-face { font-family: "NotoKufiArabic"; src: url("assets/fonts/NotoKufiArabic-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "NotoKufiArabic"; src: url("assets/fonts/NotoKufiArabic-Bold.ttf") format("truetype"); font-weight: 700; }
+:root { --primary: #2B4A6F; --primary-light: #4F77A7; --primary-dark: #1C324B; --text: #181818; --muted: #5a5a5a; --border: rgba(43,74,111,.14); }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "NotoKufiArabic", system-ui, sans-serif; color: var(--text); background: linear-gradient(180deg, #eef2f7 0%, #f8fafc 100%); min-height: 100vh; display: flex; flex-direction: column; }
+a { color: var(--primary); }
+.site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 14px 28px; background: linear-gradient(160deg, var(--primary-dark), var(--primary)); }
+.site-brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; }
+.site-brand img { width: 40px; height: 40px; object-fit: contain; }
+.site-header nav { display: flex; gap: 18px; }
+.site-header nav a { color: rgba(255,255,255,.88); text-decoration: none; font-size: .95rem; }
+.site-header nav a:hover { color: #fff; text-decoration: underline; }
+.hero { flex: 1; max-width: 760px; margin: 0 auto; padding: 56px 24px; text-align: center; }
+.hero-logo { width: 140px; max-width: 50%; }
+.hero h1 { margin: 18px 0 4px; color: var(--primary-dark); font-size: 2rem; }
+.hero-en { margin: 0 0 20px; color: var(--muted); }
+.lead { line-height: 1.9; font-size: 1.05rem; }
+.lead.en { color: var(--muted); font-size: .98rem; }
+.actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+.btn { display: inline-block; padding: 12px 22px; border-radius: 12px; background: var(--primary); color: #fff; text-decoration: none; font-weight: 700; }
+.btn.ghost { background: transparent; color: var(--primary); border: 1.5px solid var(--primary); }
+.doc { flex: 1; width: 100%; max-width: 900px; margin: 0 auto; padding: 32px 20px; display: grid; gap: 24px; }
+.doc-card { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 28px 32px; box-shadow: 0 12px 32px rgba(28,50,75,.08); }
+.doc-card h1 { margin-top: 0; font-size: 1.4rem; color: var(--primary-dark); line-height: 1.6; }
+.doc-card h3 { margin: 24px 0 8px; color: var(--primary); font-size: 1.05rem; }
+.doc-card p { margin: 0 0 8px; line-height: 1.9; }
+.doc-card[dir="ltr"] { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.meta { color: var(--muted); font-size: .9rem; }
+.site-footer { padding: 18px; text-align: center; color: var(--muted); font-size: .85rem; }
+@media (max-width: 600px) { .site-header { padding: 12px 16px; } .doc-card { padding: 20px; } .hero h1 { font-size: 1.6rem; } }

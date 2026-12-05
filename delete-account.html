@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>طلب حذف الحساب | منصة ياقوت التعليمية</title>
+    <meta
+      name="description"
+      content="تأكيد طلب حذف حساب منصة ياقوت التعليمية عبر البريد الإلكتروني وكلمة المرور."
+    />
+    <link rel="icon" type="image/png" href="assets/app_logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js"></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="brand-panel">
+        <img class="brand-logo" src="assets/app_logo.png" alt="شعار منصة ياقوت التعليمية" />
+        <div class="brand-copy">
+          <p class="eyebrow">Yaqoot Educational Platform</p>
+          <h1>تأكيد طلب حذف الحساب</h1>
+          <p class="lead">
+            أدخل البريد الإلكتروني وكلمة السر المرتبطين بحسابك لإرسال طلب الحذف
+            بشكل مؤكد وآمن.
+          </p>
+        </div>
+
+        <div class="info-strip">
+          <div>
+            <strong>مدة السماح</strong>
+            <span>يتم حذف الحساب نهائياً بعد 90 يوماً من تاريخ الطلب.</span>
+          </div>
+          <div>
+            <strong>تسجيل الخروج</strong>
+            <span>سيتم تسجيل خروجك مباشرة بعد إرسال الطلب بنجاح.</span>
+          </div>
+          <div>
+            <strong>التراجع</strong>
+            <span>يمكن إلغاء الطلب من داخل التطبيق قبل انتهاء مدة السماح.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-panel" aria-labelledby="delete-form-title">
+        <div class="form-header">
+          <h2 id="delete-form-title">بيانات التأكيد</h2>
+          <p>لن يتم اعتماد الطلب إلا بعد التحقق من تسجيل الدخول.</p>
+        </div>
+
+        <form id="deletion-form" class="deletion-form" novalidate>
+          <label class="field">
+            <span>البريد الإلكتروني</span>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="email"
+              placeholder="name@example.com"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span>كلمة السر</span>
+            <div class="password-field">
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="••••••••"
+                minlength="6"
+                required
+              />
+              <button
+                id="toggle-password"
+                class="ghost-button"
+                type="button"
+                aria-label="إظهار كلمة السر"
+              >
+                إظهار
+              </button>
+            </div>
+          </label>
+
+          <div class="notice">
+            بإرسال هذا الطلب فأنت تؤكد أنك صاحب الحساب، وأنك تدرك أن حذف الحساب
+            نهائي بعد انتهاء مدة السماح.
+          </div>
+
+          <button id="submit-button" class="submit-button" type="submit">
+            إرسال طلب حذف الحساب
+          </button>
+        </form>
+
+        <p id="status-message" class="status-message" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>
