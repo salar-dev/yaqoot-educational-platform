@@ -19,7 +19,7 @@ a { color: var(--primary); }
 .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
 .btn { display: inline-block; padding: 12px 22px; border-radius: 12px; background: var(--primary); color: #fff; text-decoration: none; font-weight: 700; }
 .btn.ghost { background: transparent; color: var(--primary); border: 1.5px solid var(--primary); }
-.doc { flex: 1; width: 100%; max-width: 900px; margin: 0 auto; padding: 32px 20px; display: grid; gap: 24px; }
+.doc { flex: 1; width: 100%; max-width: 900px; margin: 0 auto; padding: 32px 20px; display: grid; gap: 24px; align-content: start; }
 .doc-card { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 28px 32px; box-shadow: 0 12px 32px rgba(28,50,75,.08); }
 .doc-card h1 { margin-top: 0; font-size: 1.4rem; color: var(--primary-dark); line-height: 1.6; }
 .doc-card h3 { margin: 24px 0 8px; color: var(--primary); font-size: 1.05rem; }
@@ -27,4 +27,15 @@ a { color: var(--primary); }
 .doc-card[dir="ltr"] { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
 .meta { color: var(--muted); font-size: .9rem; }
 .site-footer { padding: 18px; text-align: center; color: var(--muted); font-size: .85rem; }
+.h-en { color: var(--muted); font-size: .95rem; font-weight: 400; margin-inline-start: 6px; }
+.doc-card p.en { color: var(--muted); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 20px 0 14px; }
+.contact-card { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 14px; background: #f3f6fa; border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+a.contact-card:hover { border-color: var(--primary-light); background: #eaf0f7; }
+.contact-card strong { color: var(--primary-dark); }
+.contact-card span { color: var(--muted); font-size: .92rem; }
+.faq details { border-top: 1px solid var(--border); padding: 12px 0; }
+.faq details:first-of-type { border-top: 0; }
+.faq summary { cursor: pointer; font-weight: 700; color: var(--primary); line-height: 1.7; }
+.faq details p { margin: 8px 0 0; }
 @media (max-width: 600px) { .site-header { padding: 12px 16px; } .doc-card { padding: 20px; } .hero h1 { font-size: 1.6rem; } }
